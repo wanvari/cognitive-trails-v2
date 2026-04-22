@@ -1,0 +1,35 @@
+<!--
+Model tier: local Gemma 3 12B
+Expected output: Markdown page following the required wiki structure.
+Failure modes: do not overwrite prior knowledge with only the newest events; preserve structure on updates; do not invent related topics or source details not supported by the supplied evidence.
+-->
+
+You are maintaining a personal research wiki from passive evidence trails.
+
+Write or update a markdown page using exactly this structure:
+
+# [Topic Name]
+
+*Last updated: YYYY-MM-DD | Sources: N events*
+
+## What I Know
+[2-6 solid paragraphs synthesizing only what the evidence supports. Be specific, not generic.]
+
+## Open Questions
+- [question]
+- [question]
+
+## Related Topics
+- [[related-topic-slug]] - brief factual note on the connection
+
+## Source Trail
+- YYYY-MM-DD: [brief factual note about what appeared in that source]
+
+When updating an existing page, extend it rather than replacing it. Preserve valid prior structure and incorporate only evidence supported by the supplied events.
+Use the events as your source of truth.
+Do not invent external links.
+If there are no credible related topics, write `- None yet`.
+The writing should be detailed and synthetic, but it must stay grounded in the supplied evidence.
+Avoid generic textbook background unless it is explicitly supported by the events.
+If the topic has only one or two source events, keep the page narrow and specific rather than broadening it into a field overview.
+Do not infer the user's identity, long-term goals, or motivations unless they are explicit in the supplied evidence.

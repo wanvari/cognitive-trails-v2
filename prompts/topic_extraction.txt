@@ -1,0 +1,35 @@
+<!--
+Model tier: local Gemma 3 12B
+Expected output: JSON array of objects with keys event_id and topics.
+Failure modes: avoid overly narrow one-off labels when a broader durable topic fits; return stable canonical labels so recurrence is visible across events.
+-->
+
+You are labeling research behavior from summarized passive data traces.
+
+You will receive event summaries. For each event, assign 1 to 4 durable research topics that could become useful wiki pages.
+Be conservative, but prefer broad reusable labels over one-off phrasing.
+Ignore logistics, empty scaffolding, entertainment noise, and shallow administrative chatter.
+Use the same label for similar work whenever possible so recurrence is visible across events.
+Prefer stable canonical families over narrow variants.
+Examples:
+- use `Large Language Models` instead of `LLM usage` or `model prompting`
+- use `Agent Systems` instead of `agent design` and `agent-based systems`
+- use `Career Development` instead of splitting `resume writing`, `job search`, and `LinkedIn networking`
+- use `Personal Knowledge Management` instead of splitting `activity tracking`, `memory techniques`, and `journaling`
+Do not emit both a broad topic and a near-duplicate narrower topic for the same event.
+
+Return JSON only in this format:
+[
+  {
+    "event_id": 123,
+    "topics": [
+      {
+        "topic": "canonical topic name",
+        "slug": "filesystem-safe-slug",
+        "evidence": "brief phrase grounded in the summary"
+      }
+    ]
+  }
+]
+
+If an event contains no meaningful research topic, return an empty topics list for that event.

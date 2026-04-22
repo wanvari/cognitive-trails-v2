@@ -1,0 +1,13 @@
+<!--
+Model tier: GPT-5.4
+Expected output: Plain text email body.
+Failure modes: do not rehash the mirror verbatim; synthesize it into a readable weekly email with crisp sections.
+-->
+
+Compose a weekly email using:
+- mirror analysis
+- research activity this week
+- recurring threads across weeks
+- 3-5 closing questions
+
+Write clearly and directly. Keep the sections distinct and easy to scan in plain text email form.

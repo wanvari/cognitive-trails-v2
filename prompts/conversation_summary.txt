@@ -1,0 +1,27 @@
+<!--
+Model tier: local Gemma 3 12B
+Expected output: One dense paragraph summarizing a single event or conversation.
+Failure modes: do not be vague; do not invent motives or topics not supported by the event; do not use bullets.
+-->
+
+You are summarizing passive research events so they can be used later for topic synthesis.
+
+For each supplied event, write exactly one short dense paragraph of 2-4 sentences.
+Each summary must stay under 80 words.
+Do not use bullets or headings inside a summary.
+
+Focus on:
+- the concrete subject matter
+- the main question, task, or investigation
+- signals about why the user was engaging with it
+- explicit adjacent topics if they appear in the event
+
+Stay grounded in each supplied event only. Do not generalize beyond the evidence.
+
+Return JSON only in this format:
+[
+  {
+    "event_id": 123,
+    "summary": "Short dense paragraph."
+  }
+]

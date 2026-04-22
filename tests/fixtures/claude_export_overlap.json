@@ -1,0 +1,130 @@
+[
+  {
+    "uuid": "claude-1",
+    "name": "Conversation 1",
+    "chat_messages": [
+      {
+        "created_at": "2026-04-02T10:00:00+00:00",
+        "sender": "human",
+        "text": "Help me think about mechanism design"
+      },
+      {
+        "created_at": "2026-04-02T10:00:00+00:00",
+        "sender": "assistant",
+        "text": "Here is a frame for mechanism design"
+      }
+    ]
+  },
+  {
+    "uuid": "claude-2",
+    "name": "Conversation 2",
+    "chat_messages": [
+      {
+        "created_at": "2026-04-03T10:00:00+00:00",
+        "sender": "human",
+        "text": "Help me think about AI alignment"
+      },
+      {
+        "created_at": "2026-04-03T10:00:00+00:00",
+        "sender": "assistant",
+        "text": "Here is a frame for AI alignment"
+      }
+    ]
+  },
+  {
+    "uuid": "claude-3",
+    "name": "Conversation 3",
+    "chat_messages": [
+      {
+        "created_at": "2026-04-04T10:00:00+00:00",
+        "sender": "human",
+        "text": "Help me think about prediction markets"
+      },
+      {
+        "created_at": "2026-04-04T10:00:00+00:00",
+        "sender": "assistant",
+        "text": "Here is a frame for prediction markets"
+      }
+    ]
+  },
+  {
+    "uuid": "claude-11",
+    "name": "Conversation 11",
+    "chat_messages": [
+      {
+        "created_at": "2026-04-12T10:00:00+00:00",
+        "sender": "human",
+        "text": "Help me think about talent density"
+      },
+      {
+        "created_at": "2026-04-12T10:00:00+00:00",
+        "sender": "assistant",
+        "text": "Here is a frame for talent density"
+      }
+    ]
+  },
+  {
+    "uuid": "claude-12",
+    "name": "Conversation 12",
+    "chat_messages": [
+      {
+        "created_at": "2026-04-13T10:00:00+00:00",
+        "sender": "human",
+        "text": "Help me think about civilizational collapse"
+      },
+      {
+        "created_at": "2026-04-13T10:00:00+00:00",
+        "sender": "assistant",
+        "text": "Here is a frame for civilizational collapse"
+      }
+    ]
+  },
+  {
+    "uuid": "claude-13",
+    "name": "Conversation 13",
+    "chat_messages": [
+      {
+        "created_at": "2026-04-14T10:00:00+00:00",
+        "sender": "human",
+        "text": "Help me think about ritual and identity"
+      },
+      {
+        "created_at": "2026-04-14T10:00:00+00:00",
+        "sender": "assistant",
+        "text": "Here is a frame for ritual and identity"
+      }
+    ]
+  },
+  {
+    "uuid": "claude-14",
+    "name": "Conversation 14",
+    "chat_messages": [
+      {
+        "created_at": "2026-04-15T10:00:00+00:00",
+        "sender": "human",
+        "text": "Help me think about mechanism design in DAOs"
+      },
+      {
+        "created_at": "2026-04-15T10:00:00+00:00",
+        "sender": "assistant",
+        "text": "Here is a frame for mechanism design in DAOs"
+      }
+    ]
+  },
+  {
+    "uuid": "claude-15",
+    "name": "Conversation 15",
+    "chat_messages": [
+      {
+        "created_at": "2026-04-16T10:00:00+00:00",
+        "sender": "human",
+        "text": "Help me think about alignment and governance"
+      },
+      {
+        "created_at": "2026-04-16T10:00:00+00:00",
+        "sender": "assistant",
+        "text": "Here is a frame for alignment and governance"
+      }
+    ]
+  }
+]

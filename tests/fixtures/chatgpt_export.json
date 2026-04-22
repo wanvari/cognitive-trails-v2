@@ -1,0 +1,362 @@
+[
+  {
+    "id": "chatgpt-1",
+    "title": "Mechanism design Thread",
+    "mapping": {
+      "root": {
+        "id": "root",
+        "message": null,
+        "children": [
+          "user-1"
+        ]
+      },
+      "user-1": {
+        "id": "user-1",
+        "message": {
+          "author": {
+            "role": "user"
+          },
+          "content": {
+            "parts": [
+              "Help me research mechanism design"
+            ]
+          },
+          "create_time": 1775034000
+        },
+        "children": [
+          "assistant-1"
+        ]
+      },
+      "assistant-1": {
+        "id": "assistant-1",
+        "message": {
+          "author": {
+            "role": "assistant"
+          },
+          "content": {
+            "parts": [
+              "Here are key ideas about mechanism design"
+            ]
+          },
+          "create_time": 1775034060
+        },
+        "children": []
+      }
+    }
+  },
+  {
+    "id": "chatgpt-2",
+    "title": "AI alignment Thread",
+    "mapping": {
+      "root": {
+        "id": "root",
+        "message": null,
+        "children": [
+          "user-2"
+        ]
+      },
+      "user-2": {
+        "id": "user-2",
+        "message": {
+          "author": {
+            "role": "user"
+          },
+          "content": {
+            "parts": [
+              "Help me research ai alignment"
+            ]
+          },
+          "create_time": 1775120400
+        },
+        "children": [
+          "assistant-2"
+        ]
+      },
+      "assistant-2": {
+        "id": "assistant-2",
+        "message": {
+          "author": {
+            "role": "assistant"
+          },
+          "content": {
+            "parts": [
+              "Here are key ideas about ai alignment"
+            ]
+          },
+          "create_time": 1775120460
+        },
+        "children": []
+      }
+    }
+  },
+  {
+    "id": "chatgpt-3",
+    "title": "Theology Thread",
+    "mapping": {
+      "root": {
+        "id": "root",
+        "message": null,
+        "children": [
+          "user-3"
+        ]
+      },
+      "user-3": {
+        "id": "user-3",
+        "message": {
+          "author": {
+            "role": "user"
+          },
+          "content": {
+            "parts": [
+              "Help me research theology"
+            ]
+          },
+          "create_time": 1775206800
+        },
+        "children": [
+          "assistant-3"
+        ]
+      },
+      "assistant-3": {
+        "id": "assistant-3",
+        "message": {
+          "author": {
+            "role": "assistant"
+          },
+          "content": {
+            "parts": [
+              "Here are key ideas about theology"
+            ]
+          },
+          "create_time": 1775206860
+        },
+        "children": []
+      }
+    }
+  },
+  {
+    "id": "chatgpt-4",
+    "title": "Markets Thread",
+    "mapping": {
+      "root": {
+        "id": "root",
+        "message": null,
+        "children": [
+          "user-4"
+        ]
+      },
+      "user-4": {
+        "id": "user-4",
+        "message": {
+          "author": {
+            "role": "user"
+          },
+          "content": {
+            "parts": [
+              "Help me research markets"
+            ]
+          },
+          "create_time": 1775293200
+        },
+        "children": [
+          "assistant-4"
+        ]
+      },
+      "assistant-4": {
+        "id": "assistant-4",
+        "message": {
+          "author": {
+            "role": "assistant"
+          },
+          "content": {
+            "parts": [
+              "Here are key ideas about markets"
+            ]
+          },
+          "create_time": 1775293260
+        },
+        "children": []
+      }
+    }
+  },
+  {
+    "id": "chatgpt-5",
+    "title": "Startups Thread",
+    "mapping": {
+      "root": {
+        "id": "root",
+        "message": null,
+        "children": [
+          "user-5"
+        ]
+      },
+      "user-5": {
+        "id": "user-5",
+        "message": {
+          "author": {
+            "role": "user"
+          },
+          "content": {
+            "parts": [
+              "Help me research startups"
+            ]
+          },
+          "create_time": 1775379600
+        },
+        "children": [
+          "assistant-5"
+        ]
+      },
+      "assistant-5": {
+        "id": "assistant-5",
+        "message": {
+          "author": {
+            "role": "assistant"
+          },
+          "content": {
+            "parts": [
+              "Here are key ideas about startups"
+            ]
+          },
+          "create_time": 1775379660
+        },
+        "children": []
+      }
+    }
+  },
+  {
+    "id": "chatgpt-6",
+    "title": "Psychology Thread",
+    "mapping": {
+      "root": {
+        "id": "root",
+        "message": null,
+        "children": [
+          "user-6"
+        ]
+      },
+      "user-6": {
+        "id": "user-6",
+        "message": {
+          "author": {
+            "role": "user"
+          },
+          "content": {
+            "parts": [
+              "Help me research psychology"
+            ]
+          },
+          "create_time": 1775466000
+        },
+        "children": [
+          "assistant-6"
+        ]
+      },
+      "assistant-6": {
+        "id": "assistant-6",
+        "message": {
+          "author": {
+            "role": "assistant"
+          },
+          "content": {
+            "parts": [
+              "Here are key ideas about psychology"
+            ]
+          },
+          "create_time": 1775466060
+        },
+        "children": []
+      }
+    }
+  },
+  {
+    "id": "chatgpt-7",
+    "title": "Institutions Thread",
+    "mapping": {
+      "root": {
+        "id": "root",
+        "message": null,
+        "children": [
+          "user-7"
+        ]
+      },
+      "user-7": {
+        "id": "user-7",
+        "message": {
+          "author": {
+            "role": "user"
+          },
+          "content": {
+            "parts": [
+              "Help me research institutions"
+            ]
+          },
+          "create_time": 1775552400
+        },
+        "children": [
+          "assistant-7"
+        ]
+      },
+      "assistant-7": {
+        "id": "assistant-7",
+        "message": {
+          "author": {
+            "role": "assistant"
+          },
+          "content": {
+            "parts": [
+              "Here are key ideas about institutions"
+            ]
+          },
+          "create_time": 1775552460
+        },
+        "children": []
+      }
+    }
+  },
+  {
+    "id": "chatgpt-8",
+    "title": "History Thread",
+    "mapping": {
+      "root": {
+        "id": "root",
+        "message": null,
+        "children": [
+          "user-8"
+        ]
+      },
+      "user-8": {
+        "id": "user-8",
+        "message": {
+          "author": {
+            "role": "user"
+          },
+          "content": {
+            "parts": [
+              "Help me research history"
+            ]
+          },
+          "create_time": 1775638800
+        },
+        "children": [
+          "assistant-8"
+        ]
+      },
+      "assistant-8": {
+        "id": "assistant-8",
+        "message": {
+          "author": {
+            "role": "assistant"
+          },
+          "content": {
+            "parts": [
+              "Here are key ideas about history"
+            ]
+          },
+          "create_time": 1775638860
+        },
+        "children": []
+      }
+    }
+  }
+]

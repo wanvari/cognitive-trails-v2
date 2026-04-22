@@ -1,0 +1,1 @@
+"""Cognitive Trails project package."""

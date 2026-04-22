@@ -1,0 +1,162 @@
+[
+  {
+    "uuid": "claude-1",
+    "name": "Conversation 1",
+    "chat_messages": [
+      {
+        "created_at": "2026-04-02T10:00:00+00:00",
+        "sender": "human",
+        "text": "Help me think about mechanism design"
+      },
+      {
+        "created_at": "2026-04-02T10:00:00+00:00",
+        "sender": "assistant",
+        "text": "Here is a frame for mechanism design"
+      }
+    ]
+  },
+  {
+    "uuid": "claude-2",
+    "name": "Conversation 2",
+    "chat_messages": [
+      {
+        "created_at": "2026-04-03T10:00:00+00:00",
+        "sender": "human",
+        "text": "Help me think about AI alignment"
+      },
+      {
+        "created_at": "2026-04-03T10:00:00+00:00",
+        "sender": "assistant",
+        "text": "Here is a frame for AI alignment"
+      }
+    ]
+  },
+  {
+    "uuid": "claude-3",
+    "name": "Conversation 3",
+    "chat_messages": [
+      {
+        "created_at": "2026-04-04T10:00:00+00:00",
+        "sender": "human",
+        "text": "Help me think about prediction markets"
+      },
+      {
+        "created_at": "2026-04-04T10:00:00+00:00",
+        "sender": "assistant",
+        "text": "Here is a frame for prediction markets"
+      }
+    ]
+  },
+  {
+    "uuid": "claude-4",
+    "name": "Conversation 4",
+    "chat_messages": [
+      {
+        "created_at": "2026-04-05T10:00:00+00:00",
+        "sender": "human",
+        "text": "Help me think about religion and science"
+      },
+      {
+        "created_at": "2026-04-05T10:00:00+00:00",
+        "sender": "assistant",
+        "text": "Here is a frame for religion and science"
+      }
+    ]
+  },
+  {
+    "uuid": "claude-5",
+    "name": "Conversation 5",
+    "chat_messages": [
+      {
+        "created_at": "2026-04-06T10:00:00+00:00",
+        "sender": "human",
+        "text": "Help me think about founder control"
+      },
+      {
+        "created_at": "2026-04-06T10:00:00+00:00",
+        "sender": "assistant",
+        "text": "Here is a frame for founder control"
+      }
+    ]
+  },
+  {
+    "uuid": "claude-6",
+    "name": "Conversation 6",
+    "chat_messages": [
+      {
+        "created_at": "2026-04-07T10:00:00+00:00",
+        "sender": "human",
+        "text": "Help me think about constitutional design"
+      },
+      {
+        "created_at": "2026-04-07T10:00:00+00:00",
+        "sender": "assistant",
+        "text": "Here is a frame for constitutional design"
+      }
+    ]
+  },
+  {
+    "uuid": "claude-7",
+    "name": "Conversation 7",
+    "chat_messages": [
+      {
+        "created_at": "2026-04-08T10:00:00+00:00",
+        "sender": "human",
+        "text": "Help me think about organizational trust"
+      },
+      {
+        "created_at": "2026-04-08T10:00:00+00:00",
+        "sender": "assistant",
+        "text": "Here is a frame for organizational trust"
+      }
+    ]
+  },
+  {
+    "uuid": "claude-8",
+    "name": "Conversation 8",
+    "chat_messages": [
+      {
+        "created_at": "2026-04-09T10:00:00+00:00",
+        "sender": "human",
+        "text": "Help me think about market microstructure"
+      },
+      {
+        "created_at": "2026-04-09T10:00:00+00:00",
+        "sender": "assistant",
+        "text": "Here is a frame for market microstructure"
+      }
+    ]
+  },
+  {
+    "uuid": "claude-9",
+    "name": "Conversation 9",
+    "chat_messages": [
+      {
+        "created_at": "2026-04-10T10:00:00+00:00",
+        "sender": "human",
+        "text": "Help me think about cognition and obsession"
+      },
+      {
+        "created_at": "2026-04-10T10:00:00+00:00",
+        "sender": "assistant",
+        "text": "Here is a frame for cognition and obsession"
+      }
+    ]
+  },
+  {
+    "uuid": "claude-10",
+    "name": "Conversation 10",
+    "chat_messages": [
+      {
+        "created_at": "2026-04-11T10:00:00+00:00",
+        "sender": "human",
+        "text": "Help me think about moral uncertainty"
+      },
+      {
+        "created_at": "2026-04-11T10:00:00+00:00",
+        "sender": "assistant",
+        "text": "Here is a frame for moral uncertainty"
+      }
+    ]
+  }
+]
